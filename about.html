@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="About Aureole Labs — craftsmanship, sustainability, privacy and service commitments. Learn how we build thoughtfully." />
+  <meta property="og:title" content="Aureole Labs — We build thoughtfully" />
+  <meta property="og:description" content="From carefully sourced materials to software that improves over time, our products are designed to last." />
+  <meta property="og:image" content="https://pixabay.com/get/g528d4f618c002d67fc676bd1a1100df32706aac632de3db21ef10760306e1137b4a7226795868b14d5015d1444a81ed96d10f13bb8b8fa557e006f7dfcda6aa9_640.jpg" />
+  <meta name="theme-color" content="#6148FF" />
+  <title>Aureole Labs — About</title>
+
+  <!-- Structured data: Organization (repeated on about page) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Aureole Labs",
+    "url": "https://www.aureolelabs.example",
+    "logo": "https://images.pexels.com/photos/18362601/pexels-photo-18362601.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+  }
+  </script>
+
+  <!-- Tailwind CDN + same config for consistent styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#6148FF' },
+            secondary: { DEFAULT: '#1473E6' },
+            accent: { DEFAULT: '#FFB27A' }
+          },
+          fontFamily: {
+            display: ['"Recoleta", "Satoshi", system-ui, -apple-system, "Segoe UI", Roboto, Arial'],
+            heading: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            body: ['Inter', 'Roboto Flex', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Roboto+Flex:opsz,wght@8..144,400;500;600&display=swap');
+    *{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth} body{font-family:Inter,Roboto Flex,system-ui,-apple-system,sans-serif;background:#FBFBFC;color:#071022}
+    section{scroll-margin-top:96px}
+    *:focus-visible{outline:3px solid rgba(97,72,255,0.22);outline-offset:3px;border-radius:6px}
+    .glass{background:rgba(255,255,255,0.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.06)}
+    @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+    .fade-in-section{opacity:0;transform:translateY(12px);transition:opacity .8s ease-out,transform .8s ease-out}
+    .fade-in-section.is-visible{opacity:1;transform:translateY(0)}
+  </style>
+</head>
+<body>
+  <a href="#main" class="sr-only focus:not-sr-only focus:static focus:top-4 focus:left-4 focus:z-50 bg-white text-primary rounded px-3 py-2">Skip to main content</a>
+
+  <!-- NAV (shared style) -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent">
+    <nav id="navbar" class="transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="/index.html" class="text-2xl font-display font-bold tracking-tight text-neutral-900">Aureole Labs</a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="/index.html" class="text-neutral-700 font-medium hover:text-primary">Home</a>
+          <a href="/product.html" class="text-neutral-700 font-medium hover:text-primary">Products</a>
+          <a href="/store.html" class="text-neutral-700 font-medium hover:text-primary">Store</a>
+          <a href="/support.html" class="text-neutral-700 font-medium hover:text-primary">Support</a>
+          <a href="/about.html" class="text-neutral-700 font-medium hover:text-primary">About</a>
+          <a href="/store.html" class="ml-4 inline-flex items-center justify-center bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold shadow-sm hover:scale-105">Buy</a>
+        </div>
+        <button id="mobile-menu-button" class="md:hidden w-10 h-10 inline-flex items-center justify-center rounded-lg bg-neutral-100 text-neutral-900 hover:bg-neutral-200 focus:outline-none focus:ring-4 focus:ring-primary/20" aria-label="Toggle menu">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- mobile drawer and overlay omitted for brevity here (implementation same as index.html) -->
+  </header>
+
+  <main id="main" class="pt-20">
+
+    <!-- BRAND STORY -->
+    <section id="brand_story" aria-label="Our story" class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-display font-bold text-neutral-900 mb-4">We build thoughtfully</h1>
+          <div class="text-neutral-600 space-y-4">
+            <p>From carefully sourced materials to software that improves over time, our products are designed to last.</p>
+            <p>We balance performance with beautiful design and human-centered features that remove friction.</p>
+          </div>
+          <a href="/craft.html" class="inline-flex items-center justify-center mt-6 px-6 py-3 rounded-full bg-primary text-white font-semibold hover:scale-105">Learn about our craft</a>
+        </div>
+
+        <div>
+          <img src="https://images.unsplash.com/photo-1526406915894-7bcd65f60845?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHw2fHxhcnQtZGlyZWN0ZWQlMjBwaG90b2dyYXBoeSUyMG9mJTIwcHJvZHVjdCUyMG1hdGVyaWFsc3xlbnwwfDB8fHwxNzYxMjI3ODE0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Craftsmanship photo showing materials and finishes" class="w-full rounded-2xl overflow-hidden shadow-lg" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SUSTAINABILITY & PRIVACY -->
+    <section id="sustainability_privacy" aria-label="Sustainability and privacy" class="py-12 bg-neutral-50">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="bg-white rounded-2xl p-6 border border-neutral-100 fade-in-section">
+          <h2 class="text-xl font-semibold mb-2">Sustainability</h2>
+          <p class="text-neutral-600">We source recycled materials when possible and design for repairability. Our packaging is minimal and designed to be recycled.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-neutral-100 fade-in-section" style="transition-delay:120ms">
+          <h2 class="text-xl font-semibold mb-2">Privacy</h2>
+          <p class="text-neutral-600">Your data belongs to you — minimal collection, secure storage, transparent policies. We provide easy-to-use privacy controls in settings.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TEAM & CAREERS -->
+    <section id="team_and_careers" aria-label="Team and careers" class="py-12 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-2xl font-heading font-bold mb-6">Team & careers</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-neutral-50 rounded-2xl p-6 text-center">
+            <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Jordan Lee, CEO" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover" loading="lazy" />
+            <div class="font-semibold">Jordan Lee</div>
+            <div class="text-sm text-neutral-600">CEO</div>
+          </div>
+          <div class="bg-neutral-50 rounded-2xl p-6 text-center">
+            <img src="https://images.unsplash.com/photo-1571844083192-642c2fefd2c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwLSUyMHBlcnNvbiUyMDJ8ZW58MHwwfHx8MTc2MTIyNzgxN3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Samira Patel, SVP Product" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover" loading="lazy" />
+            <div class="font-semibold">Samira Patel</div>
+            <div class="text-sm text-neutral-600">SVP Product</div>
+          </div>
+          <div class="bg-neutral-50 rounded-2xl p-6 text-center">
+            <img src="https://images.pexels.com/photos/416405/pexels-photo-416405.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Diego Morales, Head of Engineering" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover" loading="lazy" />
+            <div class="font-semibold">Diego Morales</div>
+            <div class="text-sm text-neutral-600">Head of Engineering</div>
+          </div>
+          <div class="bg-neutral-50 rounded-2xl p-6 text-center">
+            <img src="https://pixabay.com/get/ga3aed27f72a3dead36aa5d40cf0a5745b79f17dee3019b027dfa55ff6057676e5bd8e2ce4d802bce33093eed30c00d4e9d850b935b82f3a416cc48353c2b6919_640.jpg" alt="Lina Park, Head of Design" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover" loading="lazy" />
+            <div class="font-semibold">Lina Park</div>
+            <div class="text-sm text-neutral-600">Head of Design</div>
+          </div>
+        </div>
+
+        <a href="/careers.html" class="inline-flex items-center justify-center mt-8 px-6 py-3 rounded-full bg-secondary text-white font-semibold hover:scale-105">View open roles</a>
+      </div>
+    </section>
+
+    <!-- FOOTER (shared) -->
+    <footer aria-label="Site footer" class="bg-neutral-950 text-neutral-200 py-12 mt-12">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <h4 class="font-semibold text-white">Aureole Labs</h4>
+            <ul class="mt-4 space-y-2">
+              <li><a href="/store.html" class="text-neutral-400 hover:text-white">Store</a></li>
+              <li><a href="/product.html" class="text-neutral-400 hover:text-white">Products</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-white">Support</h4>
+            <ul class="mt-4 space-y-2">
+              <li><a href="/support.html" class="text-neutral-400 hover:text-white">Warranty & Service</a></li>
+              <li><a href="/support.html#contact" class="text-neutral-400 hover:text-white">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-white">Company</h4>
+            <ul class="mt-4 space-y-2">
+              <li><a href="/about.html" class="text-neutral-400 hover:text-white">About</a></li>
+              <li><a href="/careers.html" class="text-neutral-400 hover:text-white">Careers</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-white">Legal</h4>
+            <ul class="mt-4 space-y-2">
+              <li><a href="/privacy.html" class="text-neutral-400 hover:text-white">Privacy</a></li>
+              <li><a href="/terms.html" class="text-neutral-400 hover:text-white">Terms</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-8 flex gap-3 items-center">
+          <label for="store-locator" class="sr-only">Store locator</label>
+          <input id="store-locator" type="text" placeholder="Enter ZIP or city" class="w-full md:w-64 px-3 py-2 rounded-lg bg-neutral-900 border border-neutral-800 text-sm text-neutral-200 focus:ring-4 focus:ring-primary/20" />
+          <button class="px-3 py-2 rounded-lg bg-primary text-white text-sm hover:scale-105">Find</button>
+        </div>
+
+        <div class="flex gap-3 mt-6">
+          <a href="#" class="w-9 h-9 rounded-full bg-neutral-800 flex items-center justify-center hover:bg-primary transition-colors" aria-label="Twitter"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.92c-.7.31-1.45.52-2.24.61a3.87 3.87 0 001.7-2.13 7.72 7.72 0 01-2.45.93 3.86 3.86 0 00-6.58 3.52A10.95 10.95 0 013 4.9a3.85 3.85 0 001.2 5.15 3.8 3.8 0 01-1.75-.48v.05a3.86 3.86 0 003.1 3.78 3.86 3.86 0 01-1.74.07 3.86 3.86 0 003.6 2.68A7.73 7.73 0 012 19.54a10.9 10.9 0 005.92 1.74c7.1 0 11-5.88 11-10.97v-.5c.76-.55 1.4-1.24 1.92-2.03a7.68 7.68 0 01-2.74.75z"/></svg></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-neutral-800 flex items-center justify-center hover:bg-primary transition-colors" aria-label="LinkedIn"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.82v2.1h.05c.53-1 1.83-2.1 3.77-2.1 4.03 0 4.78 2.65 4.78 6.09V24h-4V15.1c0-2.13-.04-4.87-2.96-4.87-2.96 0-3.42 2.32-3.42 4.73V24h-4V8z"/></svg></a>
+        </div>
+
+        <div class="mt-6 text-neutral-500 text-sm">© 2025 Aureole Labs. All rights reserved.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Intersection Observer for fade-in sections
+    (function(){
+      const observerOptions = { threshold: 0.08, rootMargin: '0px 0px -60px 0px' };
+      const observer = new IntersectionObserver((entries)=>{
+        entries.forEach(entry => {
+          if (entry.isIntersecting) entry.target.classList.add('is-visible');
+        });
+      }, observerOptions);
+      document.querySelectorAll('.fade-in-section').forEach(el => observer.observe(el));
+    })();
+
+    // Minimal navbar scroll effect (change background on scroll)
+    (function(){
+      const navbar = document.getElementById('navbar');
+      function onScroll(){
+        if (window.scrollY > 80){
+          navbar.classList.add('bg-white','shadow-md');
+        } else {
+          navbar.classList.remove('bg-white','shadow-md');
+        }
+      }
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+
+    // Mobile drawer toggle (simple)
+    (function(){
+      const btn = document.getElementById('mobile-menu-button');
+      btn?.addEventListener('click', ()=>{ alert('Mobile menu open — in production this opens a drawer identical to the home page.'); });
+    })();
+  </script>
+</body>
+</html>
